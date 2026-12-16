@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+vendor/
+.venv/
+__pycache__/
+# builds
+dist/
+build/
+*.egg-info/
+# environment and secrets
+.env
+.env.*
+!.env.example
+# data — patient-derived data must never enter git
+ml/data/raw/
+ml/data/interim/
+ml/data/processed/
+research/data/
+*.sav
+*.csv
+!packages/knowledge-base/**/*.csv
+# model artefacts are versioned in the registry, not git
+ml/registry/artifacts/
+*.onnx
+*.pkl
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store

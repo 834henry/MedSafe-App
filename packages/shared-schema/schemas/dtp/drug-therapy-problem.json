@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "medsafe-ng/dtp/drug-therapy-problem.json",
+  "version": "0.1.0",
+  "title": "Drug therapy problem (FHIR analogue: DetectedIssue)",
+  "type": "object",
+  "required": [
+    "id",
+    "patient_id",
+    "review_id",
+    "category",
+    "source",
+    "recorded_by",
+    "recorded_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Client-generated ULID"
+    },
+    "patient_id": {
+      "type": "string",
+      "description": "Pseudonymous patient ID"
+    },
+    "review_id": {
+      "type": "string"
+    },
+    "medication_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "category": {
+      "$ref": "dtp-taxonomy.json"
+    },
+    "pcne_cause_code": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "PCNE v9.1 cause code"
+    },
+    "description": {
+      "type": "string"
+    },
+    "source": {
+      "enum": [
+        "pharmacist",
+        "rule",
+        "ai_accepted",
+        "ai_edited"
+      ]
+    },
+    "ai_suggestion_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "intervention": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "prescriber_response": {
+      "enum": [
+        "pending",
+        "accepted",
+        "declined",
+        "not_applicable"
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "unresolved",
+        "resolved",
+        "partially_resolved",
+        "unknown"
+      ]
+    },
+    "recorded_by": {
+      "type": "string"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

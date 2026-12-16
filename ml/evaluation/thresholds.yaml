@@ -1,0 +1,14 @@
+# Pre-specified acceptance thresholds (proposal Section 2.2). A model failing these cannot be registered;
+# the affected DTP category falls back to rules_only.
+dtp:
+  auroc_min: 0.80
+  sensitivity_min: 0.80
+  ppv_min_at_operating_point: 0.50
+  external_auroc_max_drop: 0.05
+assistant:
+  accuracy_min: 0.90
+  critical_errors_max: 0
+  test_set_size: 200
+annotation:
+  cohens_kappa_min: 0.70
+  calibration_round_size: 100

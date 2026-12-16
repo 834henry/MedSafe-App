@@ -1,0 +1,234 @@
+{
+ "generated_from": "index.html",
+ "drug_count": 931,
+ "categories": [
+  {
+   "name": "ADHD",
+   "count": 15
+  },
+  {
+   "name": "ANAESTHETICS",
+   "count": 18
+  },
+  {
+   "name": "ANALGESICS",
+   "count": 30
+  },
+  {
+   "name": "ANTI-PARKINSON DRUGS",
+   "count": 14
+  },
+  {
+   "name": "ANTI-TUBERCULOSIS DRUGS",
+   "count": 15
+  },
+  {
+   "name": "ANTI-ULCER DRUGS",
+   "count": 25
+  },
+  {
+   "name": "ANTIANGINALS",
+   "count": 8
+  },
+  {
+   "name": "ANTIARRHYTHMICS",
+   "count": 22
+  },
+  {
+   "name": "ANTIBIOTICS",
+   "count": 48
+  },
+  {
+   "name": "ANTICOAGULANTS",
+   "count": 18
+  },
+  {
+   "name": "ANTIDEPRESSANTS",
+   "count": 21
+  },
+  {
+   "name": "ANTIDIABETICS",
+   "count": 39
+  },
+  {
+   "name": "ANTIDIARRHOEALS",
+   "count": 15
+  },
+  {
+   "name": "ANTIDOTES",
+   "count": 14
+  },
+  {
+   "name": "ANTIEMETICS",
+   "count": 23
+  },
+  {
+   "name": "ANTIEPILEPTICS (ANTICONVULSANTS)",
+   "count": 20
+  },
+  {
+   "name": "ANTIFUNGALS",
+   "count": 17
+  },
+  {
+   "name": "ANTIHELMINTHICS",
+   "count": 7
+  },
+  {
+   "name": "ANTIHISTAMINES",
+   "count": 20
+  },
+  {
+   "name": "ANTIHYPERTENSIVES",
+   "count": 44
+  },
+  {
+   "name": "ANTIMALARIALS",
+   "count": 14
+  },
+  {
+   "name": "ANTINEOPLASTICS",
+   "count": 59
+  },
+  {
+   "name": "ANTIPLATELETS",
+   "count": 12
+  },
+  {
+   "name": "ANTIPROTOZOALS",
+   "count": 4
+  },
+  {
+   "name": "ANTIPSYCHOTICS",
+   "count": 13
+  },
+  {
+   "name": "ANTIRETROVIRALS",
+   "count": 26
+  },
+  {
+   "name": "ANTIVIRALS",
+   "count": 27
+  },
+  {
+   "name": "ANXIOLYTICS",
+   "count": 9
+  },
+  {
+   "name": "BARBITURATES",
+   "count": 6
+  },
+  {
+   "name": "BPH (BENIGN PROSTATIC HYPERPLASIA) MEDICATIONS",
+   "count": 13
+  },
+  {
+   "name": "BRONCHODILATORS",
+   "count": 15
+  },
+  {
+   "name": "CORTICOSTEROIDS",
+   "count": 22
+  },
+  {
+   "name": "COUGH SUPPRESSANTS",
+   "count": 7
+  },
+  {
+   "name": "DEMENTIA",
+   "count": 21
+  },
+  {
+   "name": "DERMATOLOGICALS",
+   "count": 20
+  },
+  {
+   "name": "ELECTROLYTES",
+   "count": 14
+  },
+  {
+   "name": "EMERGENCY AND ANAPHYLAXIS DRUGS",
+   "count": 6
+  },
+  {
+   "name": "ENDOCRINE",
+   "count": 12
+  },
+  {
+   "name": "ENT",
+   "count": 14
+  },
+  {
+   "name": "ERECTILE DYSFUNCTION DRUGS",
+   "count": 3
+  },
+  {
+   "name": "GOUT MEDICATIONS",
+   "count": 5
+  },
+  {
+   "name": "GU/RENAL",
+   "count": 14
+  },
+  {
+   "name": "HAEMATOLOGICALS",
+   "count": 14
+  },
+  {
+   "name": "IBD BIOLOGICS",
+   "count": 8
+  },
+  {
+   "name": "IMMUNOSUPPRESSANTS",
+   "count": 12
+  },
+  {
+   "name": "LAXATIVES",
+   "count": 6
+  },
+  {
+   "name": "LIPID-LOWERING AGENTS",
+   "count": 12
+  },
+  {
+   "name": "MISCELLANEOUS",
+   "count": 12
+  },
+  {
+   "name": "MUSCLE RELAXANTS",
+   "count": 5
+  },
+  {
+   "name": "OBSTETRICS/GYNAECOLOGY",
+   "count": 20
+  },
+  {
+   "name": "OPHTHALMOLOGICALS",
+   "count": 20
+  },
+  {
+   "name": "OSTEOPOROSIS DRUGS",
+   "count": 8
+  },
+  {
+   "name": "RESPIRATORY BIOLOGICS",
+   "count": 6
+  },
+  {
+   "name": "RHEUMATOLOGY/DMARDS",
+   "count": 15
+  },
+  {
+   "name": "SEDATIVE-HYPNOTICS",
+   "count": 6
+  },
+  {
+   "name": "THYROID DRUGS",
+   "count": 4
+  },
+  {
+   "name": "VITAMINS",
+   "count": 14
+  }
+ ]
+}

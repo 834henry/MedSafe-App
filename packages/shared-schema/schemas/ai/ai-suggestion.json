@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "medsafe-ng/ai/ai-suggestion.json",
+  "version": "0.1.0",
+  "title": "AI suggestion (ADR-0005)",
+  "type": "object",
+  "required": [
+    "id",
+    "engine",
+    "model_version",
+    "mode",
+    "inputs_hash",
+    "output",
+    "created_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "engine": {
+      "enum": [
+        "dtp",
+        "interactions",
+        "pharmacovigilance",
+        "assistant"
+      ]
+    },
+    "model_version": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "silent",
+        "active",
+        "rules_only"
+      ]
+    },
+    "inputs_hash": {
+      "type": "string",
+      "description": "Hash of the de-identified input, for reproducibility"
+    },
+    "output": {
+      "type": "object"
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "explanation": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Feature attributions (SHAP) or cited sources"
+    },
+    "shown_to_user": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

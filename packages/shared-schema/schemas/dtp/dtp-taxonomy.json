@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "medsafe-ng/dtp/dtp-taxonomy.json",
+  "version": "1.0.0",
+  "title": "DTP category (Cipolle, Strand & Morley 2012)",
+  "type": "string",
+  "oneOf": [
+    {
+      "const": "unnecessary_drug_therapy",
+      "title": "Unnecessary drug therapy",
+      "x-need": "indication"
+    },
+    {
+      "const": "needs_additional_therapy",
+      "title": "Needs additional drug therapy",
+      "x-need": "indication"
+    },
+    {
+      "const": "ineffective_drug",
+      "title": "Ineffective drug",
+      "x-need": "effectiveness"
+    },
+    {
+      "const": "dosage_too_low",
+      "title": "Dosage too low",
+      "x-need": "effectiveness"
+    },
+    {
+      "const": "adverse_drug_reaction",
+      "title": "Adverse drug reaction",
+      "x-need": "safety"
+    },
+    {
+      "const": "dosage_too_high",
+      "title": "Dosage too high",
+      "x-need": "safety"
+    },
+    {
+      "const": "non_adherence",
+      "title": "Non-adherence",
+      "x-need": "adherence"
+    }
+  ]
+}

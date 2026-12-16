@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "medsafe-ng/ai/pharmacist-decision.json",
+  "version": "0.1.0",
+  "title": "Pharmacist decision on an AI suggestion",
+  "type": "object",
+  "required": [
+    "id",
+    "ai_suggestion_id",
+    "decision",
+    "decided_by",
+    "decided_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "ai_suggestion_id": {
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "accepted",
+        "edited",
+        "rejected"
+      ]
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "edited_output": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "decided_by": {
+      "type": "string"
+    },
+    "decided_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

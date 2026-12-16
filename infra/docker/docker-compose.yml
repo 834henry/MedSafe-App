@@ -1,0 +1,32 @@
+# Local development stack. Start with: docker compose -f infra/docker/docker-compose.yml up
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: ${DB_DATABASE:-medsafe}
+      MYSQL_USER: ${DB_USERNAME:-medsafe}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-change-me}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root-change-me}
+    ports: ["3306:3306"]
+    volumes: [mysql-data:/var/lib/mysql]
+
+  api:
+    build: ../../apps/api
+    env_file: ../../.env
+    ports: ["8000:8000"]
+    depends_on: [mysql]
+
+  ai:
+    build: ../../apps/ai
+    env_file: ../../.env
+    ports: ["8001:8001"]
+    volumes: [model-registry:/models]
+
+  web:
+    build: ../../apps/web
+    ports: ["5173:5173"]
+    depends_on: [api]
+
+volumes:
+  mysql-data:
+  model-registry:

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "medsafe-ng/pharmacovigilance/yellow-form.json",
+  "version": "0.0.1",
+  "title": "e-Yellow Form — PROVISIONAL",
+  "description": "Placeholder built from the standard minimum ICSR elements (identifiable patient, reporter, suspected medicine, reaction). Replace with the exact NAFDAC NPC field set agreed at the co-design workshop (A6).",
+  "type": "object",
+  "required": [
+    "id",
+    "patient",
+    "suspected_medicines",
+    "reaction",
+    "reporter"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "source_dtp_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "patient": {
+      "type": "object",
+      "properties": {
+        "initials": {
+          "type": "string"
+        },
+        "age_years": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "sex": {
+          "enum": [
+            "male",
+            "female",
+            "unknown"
+          ]
+        },
+        "weight_kg": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "suspected_medicines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "atc_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "dose": {
+            "type": "string"
+          },
+          "route": {
+            "type": "string"
+          },
+          "start_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stop_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "batch_number": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "indication": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "concomitant_medicines": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "reaction": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "meddra_pt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "onset_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "seriousness": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "outcome": {
+          "type": "string"
+        },
+        "naranjo_score": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "reporter": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "profession": {
+          "type": "string"
+        },
+        "facility": {
+          "type": "string"
+        },
+        "phone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "email": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "queued",
+        "exported",
+        "acknowledged"
+      ]
+    }
+  }
+}
